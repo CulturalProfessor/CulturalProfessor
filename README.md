@@ -28,7 +28,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-2%2C432%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-388%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-389%20hrs%2043%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -57,16 +57,18 @@ Sunday                   352 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    2 hrs 31 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              2 mins              █████████████████████████   100.00 % 
+Claude Code              2 hrs 31 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+scratch-2026-11-08-71fb181 hr 27 mins        ███████████████░░░░░░░░░░   58.04 % 
+crawler                  1 hr 2 mins         ██████████░░░░░░░░░░░░░░░   41.14 % 
+lob                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    2 hrs 31 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -82,7 +84,7 @@ GDScript                 2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 21/11/2026 23:35:59 UTC
+ Last Updated on 22/11/2026 23:49:23 UTC
 <!--END_SECTION:waka-->
 
 ---
