@@ -26,9 +26,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C432%20hrs%2059%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C433%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-389%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-390%20hrs%2012%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -57,17 +57,21 @@ Sunday                   352 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    1 hr 18 mins        █████████████████████████   100.00 % 
+Other                    1 hr 27 mins        ████████████████████████░   94.26 % 
+C++                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-Claude Code              1 hr 18 mins        █████████████████████████   100.00 % 
+Claude Code              1 hr 30 mins        ████████████████████████░   97.51 % 
+VS Code                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
 
 🐱‍💻 Projects: 
-crawler                  1 hr 2 mins         ████████████████████░░░░░   78.94 % 
-lob                      16 mins             █████░░░░░░░░░░░░░░░░░░░░   21.06 % 
+crawler                  1 hr 2 mins         █████████████████░░░░░░░░   67.13 % 
+lob                      21 mins             ██████░░░░░░░░░░░░░░░░░░░   23.65 % 
+deepvue                  8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
 
 💻 Operating System: 
-Linux                    1 hr 18 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 32 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -83,7 +87,7 @@ GDScript                 2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 01:39:42 UTC
+ Last Updated on 28/11/2026 23:58:16 UTC
 <!--END_SECTION:waka-->
 
 ---
