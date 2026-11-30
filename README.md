@@ -57,21 +57,20 @@ Sunday                   352 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    1 hr 27 mins        ████████████████████████░   94.26 % 
-C++                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Other                    23 mins             ████████████████████░░░░░   81.79 % 
+C++                      5 mins              █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🔥 Editors: 
-Claude Code              1 hr 30 mins        ████████████████████████░   97.51 % 
-VS Code                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+Claude Code              26 mins             ███████████████████████░░   92.09 % 
+VS Code                  2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
 
 🐱‍💻 Projects: 
-crawler                  1 hr 2 mins         █████████████████░░░░░░░░   67.13 % 
-lob                      21 mins             ██████░░░░░░░░░░░░░░░░░░░   23.65 % 
-deepvue                  8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
+lob                      20 mins             ██████████████████░░░░░░░   70.76 % 
+deepvue                  8 mins              ███████░░░░░░░░░░░░░░░░░░   29.24 % 
 
 💻 Operating System: 
-Linux                    1 hr 32 mins        █████████████████████████   100.00 % 
+Linux                    29 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -87,7 +86,7 @@ GDScript                 2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 23:58:16 UTC
+ Last Updated on 30/11/2026 00:42:56 UTC
 <!--END_SECTION:waka-->
 
 ---
