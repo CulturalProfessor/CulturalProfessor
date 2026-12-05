@@ -33,21 +33,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                166 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
-🌆 Daytime                919 commits         ███████░░░░░░░░░░░░░░░░░░   27.94 % 
-🌃 Evening                1717 commits        █████████████░░░░░░░░░░░░   52.20 % 
-🌙 Night                  487 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
+🌞 Morning                176 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
+🌆 Daytime                960 commits         ███████░░░░░░░░░░░░░░░░░░   28.16 % 
+🌃 Evening                1785 commits        █████████████░░░░░░░░░░░░   52.36 % 
+🌙 Night                  488 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   436 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
-Tuesday                  369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
-Wednesday                546 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
-Thursday                 523 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
-Friday                   479 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
-Saturday                 584 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.76 % 
-Sunday                   352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
+Monday                   466 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+Tuesday                  369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
+Wednesday                576 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.90 % 
+Thursday                 570 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+Friday                   491 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
+Saturday                 585 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
+Sunday                   352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
 ```
 
 
@@ -57,20 +57,20 @@ Sunday                   352 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    23 mins             ████████████████████░░░░░   81.79 % 
-C++                      5 mins              █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Other                    8 mins              ███████████████░░░░░░░░░░   61.62 % 
+C++                      5 mins              ██████████░░░░░░░░░░░░░░░   38.23 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 🔥 Editors: 
-Claude Code              26 mins             ███████████████████████░░   92.09 % 
-VS Code                  2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
+Claude Code              11 mins             █████████████████████░░░░   83.34 % 
+VS Code                  2 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.66 % 
 
 🐱‍💻 Projects: 
-lob                      20 mins             ██████████████████░░░░░░░   70.76 % 
-deepvue                  8 mins              ███████░░░░░░░░░░░░░░░░░░   29.24 % 
+deepvue                  8 mins              ███████████████░░░░░░░░░░   61.62 % 
+lob                      5 mins              ██████████░░░░░░░░░░░░░░░   38.38 % 
 
 💻 Operating System: 
-Linux                    29 mins             █████████████████████████   100.00 % 
+Linux                    13 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -86,7 +86,7 @@ GDScript                 2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 19:56:51 UTC
+ Last Updated on 05/12/2026 01:20:49 UTC
 <!--END_SECTION:waka-->
 
 ---
