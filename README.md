@@ -57,20 +57,16 @@ Sunday                   352 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    8 mins              ███████████████░░░░░░░░░░   61.62 % 
-C++                      5 mins              ██████████░░░░░░░░░░░░░░░   38.23 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              11 mins             █████████████████████░░░░   83.34 % 
-VS Code                  2 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.66 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-deepvue                  8 mins              ███████████████░░░░░░░░░░   61.62 % 
-lob                      5 mins              ██████████░░░░░░░░░░░░░░░   38.38 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    13 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -86,7 +82,7 @@ GDScript                 2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 01:20:49 UTC
+ Last Updated on 06/12/2026 00:32:35 UTC
 <!--END_SECTION:waka-->
 
 ---
